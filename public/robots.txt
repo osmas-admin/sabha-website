@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://om-sri-mahaganapathy-annadhana-sabha.org/sitemap.xml

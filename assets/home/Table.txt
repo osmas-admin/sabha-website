@@ -1,0 +1,25 @@
+Month	Pooja	Opening date	Closing date
+December 2025	Madala Pooja	27/12/2025	 
+ 	Thirunadai Thirappu - Makaravilakku Mahotsavam	30/12/2025	20/01/2026
+January 2026	Makaravilakku Day	14/01/2026	
+February 2026	Monthly Pooja – Kumbham	12/02/2026 5pm	17/02/2026 10pm
+March 2026	Monthly Pooja – Meenam	14/03/2026 5pm	19/03/2026 10pm
+ 	Sabarimala Utsavam	22/03/2026 5pm	01/04/2026 10pm
+ 	Kodiyettu	23/03/2026	
+April 2026	Pankuni Uthram & Arattu	01/04/2026	
+ 	Meda Vishu Festival	11/04/2026 5pm	18/04/2026 10pm
+ 	Vishnu	15/04/2026	 
+May 2026	Monthly Pooja – Edavam	14/05/2026 5pm	19/05/2026 10pm
+ 	Idol Installation Pooja	25/05/2026 5pm	26/05/2026 10pm
+June 2026	Monthly Pooja – Midhunam	14/06/2026 5pm	19/06/2026 10pm
+July 2026	Monthly Pooja – Karkkidakam	16/07/2026 5pm	21/07/2026 10pm
+August 2026	Monthly Pooja – Chingam	16/08/2026 5pm	21/08/2026 10pm
+ 	Onam Pooja	24/08/2026 5pm	28/08/2026 10pm
+ 	Onam Day	26/08/2026	 
+September 2026	Monthly Pooja – Kanni	16/09/2026 5pm	21/09/2026 10pm
+October 2026	Monthly Pooja – Thulam	17/10/2026 5pm	22/10/2026 10pm
+November 2026	Sree Chithra Atta Thirunal	06/11/2026 5pm	07/11/2026 10pm
+ 	Mandala Pooja Maholsavam	16/11/2026 5pm	27/12/2026 10pm
+December 2026	Madala Pooja	27/12/2026	 
+ 	Thirunadai Thirappu - Makaravilakku Mahotsavam	30/12/2026	20/01/2027
+January 2027	Makaravilakku Day	14/01/2027	
